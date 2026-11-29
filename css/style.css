@@ -16,14 +16,21 @@ body {
   color: var(--noir);
 }
 
+section {
+  padding: 56px 20px;
+}
+
 header {
   background: var(--beige);
+  padding: 0 20px;
+  border-bottom: 1px solid var(--marron);
+}
+
+.barre {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 20px;
   height: 56px;
-  border-bottom: 1px solid var(--marron);
 }
 
 .logo {
@@ -37,16 +44,14 @@ nav a {
   margin-left: 20px;
 }
 
+.conteneur {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
 #accueil {
   background: var(--rose-clair);
   color: var(--noir);
-  padding: 56px 20px;
-}
-
-#services {
-  background: var(--beige-clair);
-  color: var(--noir);
-  padding: 56px 20px;
 }
 
 .grille-services {
@@ -78,7 +83,7 @@ h3 {
 
 .bouton {
   display: inline-block;
-  background: var(--marron);
+  background: var(--noir);
   color: var(--beige-clair);
   padding: 14px 26px;
   border-radius: 999px;
@@ -91,7 +96,7 @@ h3 {
 }
 
 footer {
-  background: var(--marron);
+  background: var(--noir);
   color: var(--beige-clair);
   padding: 24px 20px;
   text-align: center;
@@ -115,11 +120,7 @@ footer {
     font-size: 1.6rem;
   }
 
-  #accueil {
-    padding: 40px 16px;
-  }
-
-  #services {
+  section {
     padding: 40px 16px;
   }
 }
