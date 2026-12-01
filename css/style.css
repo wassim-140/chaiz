@@ -11,7 +11,7 @@
 
 body {
   margin: 0;
-  font-family: sans-serif;
+  font-family: 'Poppins', sans-serif;
   background: var(--beige-clair);
   color: var(--noir);
 }
@@ -95,6 +95,11 @@ h3 {
   background: var(--marron-clair);
 }
 
+.liens-contact {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
 footer {
   background: var(--noir);
   color: var(--beige-clair);
