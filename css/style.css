@@ -21,6 +21,9 @@ section {
 }
 
 header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   background: var(--beige);
   padding: 0 20px;
   border-bottom: 1px solid var(--marron);
@@ -54,7 +57,7 @@ nav a {
   color: var(--noir);
 }
 
-.grille-services {
+.grille {
   display: grid;
   gap: 20px;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
